@@ -7,7 +7,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score
 
 # Load Data
-df = pd.read_csv("data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
+df = pd.read_csv("../data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 
 # Cleaning
 df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")

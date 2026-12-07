@@ -9,10 +9,10 @@ from sklearn.metrics import (
     f1_score
 )
 
-from knn_scratch import KNNFromScratch
+from implementations.knn_scratch import KNNFromScratch
 
 # Load Data
-df = pd.read_csv("data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
+df = pd.read_csv("../data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 
 # Cleaning
 df["TotalCharges"] = pd.to_numeric(

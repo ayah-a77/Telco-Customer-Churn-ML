@@ -5,7 +5,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 
 # Load Data
-df = pd.read_csv("data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
+df = pd.read_csv("../data/WA_Fn-UseC_-Telco-Customer-Churn.csv")
 
 # Data Cleaning
 df["TotalCharges"] = pd.to_numeric(
@@ -49,17 +49,17 @@ model.fit(X_scaled, y)
 # Save files
 joblib.dump(
     model,
-    "models/logistic_model.pkl"
+    "../models/logistic_model.pkl"
 )
 
 joblib.dump(
     scaler,
-    "models/scaler.pkl"
+    "../models/scaler.pkl"
 )
 
 joblib.dump(
     X.columns.tolist(),
-    "models/features.pkl"
+    "../models/features.pkl"
 )
 
 print("Model saved successfully!")
