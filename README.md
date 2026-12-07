@@ -97,5 +97,5 @@ Scikit-Learn
 Matplotlib
 Seaborn
 Streamlit
-Author
+Author:
 Ayah Radi Abu Laymoon
